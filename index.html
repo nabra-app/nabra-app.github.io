@@ -33,7 +33,6 @@ a{color:var(--t)}
 .leiste.dunkel{background:rgba(10,14,14,.72);border-color:rgba(255,255,255,.1);color:#f5f5f7}.leiste.dunkel .sprachen{background:rgba(255,255,255,.14)}.leiste.dunkel .sprachen button{color:#c7c7cc}.leiste.dunkel .sprachen button[aria-pressed=true]{background:#f5f5f7;color:#1d1d1f}.leiste.dunkel .zuhilfe{color:#f5f5f7}
 .sprachen button[lang=ar]{font-size:16px}
 .leiste .knopf{font-size:14px;padding:7px 15px}
-.eu{display:block;margin-top:12px;font-size:14px;color:var(--leise)}
 .pro{display:inline-block;font-size:13px;font-weight:600;line-height:1;letter-spacing:.02em;color:var(--t);border:1.5px solid currentColor;border-radius:99px;padding:5px 10px;margin-bottom:16px}
 :focus-visible{outline:3px solid var(--th);outline-offset:3px;border-radius:8px}
 /* Szenen: hoher Abschnitt, Inhalt bleibt stehen, Scrollen steuert die Bewegung */
@@ -141,7 +140,7 @@ main{background:#fff}   /* die Grundfarbe von html/body wechselt im dunklen Teil
 .schluss{background:radial-gradient(ellipse 60% 90% at 50% 30%,#1a9a8c 0%,#11625f 50%,#0a3b42 100%);color:#fff;text-align:center;padding:clamp(100px,18vh,200px) 24px}
 .schluss img{width:132px;height:132px;border-radius:22.5%;box-shadow:0 24px 60px rgba(0,0,0,.35)}
 .schluss h2{font-size:clamp(38px,6vw,80px);margin:28px 0 30px}
-.schluss .knopf{background:#fff;color:#0a3b42}.schluss .eu{color:rgba(255,255,255,.8)}
+.schluss .knopf{background:#fff;color:#0a3b42}
 /* 9 Hilfe */
 .hilfe{background:var(--grund);padding:90px 0 60px;scroll-margin-top:56px;font-size:17px}
 .hilfe .mitte{max-width:800px}
@@ -165,7 +164,7 @@ footer a{color:inherit;margin:0 6px;white-space:nowrap}
 /* niedrige Fenster: kleines iPhone hochkant, iPhone quer */
 @media(max-width:599px) and (max-height:700px){.s-held .pin,.s-kann .pin{--fh:calc(51svh/.8958)}}
 @media(max-width:599px) and (max-height:600px){.stimme{display:none}.s-held .pin,.s-kann .pin{--fh:calc(48svh/.8958)}.satz,.stufe{top:66px}}
-@media(max-height:480px) and (orientation:landscape){.auftakt .tag{font-size:18px}.auftakt .eu{margin-top:6px}.auftakt .knopf{padding:9px 22px;font-size:16px}.satz p,.stufe p{font-size:16px;margin-top:8px}.stimme{height:30px;margin-top:10px}[lang=ar] .satz p,[lang=ar] .stufe p{line-height:1.5}}
+@media(max-height:480px) and (orientation:landscape){.auftakt .tag{font-size:18px}.auftakt .knopf{padding:9px 22px;font-size:16px}.satz p,.stufe p{font-size:16px;margin-top:8px}.stimme{height:30px;margin-top:10px}[lang=ar] .satz p,[lang=ar] .stufe p{line-height:1.5}}
 /* Safari auf dem iPhone färbt den Rand oben nur mit, wenn die Leiste eine volle Farbe hat */
 @media(max-width:1024px){.leiste{background:#fbfbfd;-webkit-backdrop-filter:none;backdrop-filter:none}.leiste.dunkel{background:#0a0e0e}}
 </style><script>(function(){
@@ -273,7 +272,7 @@ footer a{color:inherit;margin:0 6px;white-space:nowrap}
 <div class="sprachen"><button type="button" data-wahl="de" lang="de" aria-label="Deutsch">DE</button><button type="button" data-wahl="ar" lang="ar" aria-label="العربية">ع</button><button type="button" data-wahl="en" lang="en" aria-label="English">EN</button></div><a class="knopf" data-lang="de" lang="de" href="https://apps.apple.com/app/nabra-teleprompter/id6848835302">Laden</a><a class="knopf" data-lang="en" lang="en" href="https://apps.apple.com/app/nabra-teleprompter/id6848835302">Get</a><a class="knopf" data-lang="ar" lang="ar" href="https://apps.apple.com/app/nabra-teleprompter/id6848835302">تحميل</a></div></header>
 <div data-lang="de" lang="de" dir="ltr"><main>
 <section class="szene s-held"><div class="pin">
-<div class="auftakt"><img class="zeichen" src="nabra-symbol.png" width="256" height="256" alt="Nabra-Logo"><h1>Nabra</h1><p class="tag">Ablesen, ohne dass es auffällt.</p><a class="knopf" href="https://apps.apple.com/app/nabra-teleprompter/id6848835302">Im App Store laden</a><span class="eu">Bald auch in der EU verfügbar.</span></div>
+<div class="auftakt"><img class="zeichen" src="nabra-symbol.png" width="256" height="256" alt="Nabra-Logo"><h1>Nabra</h1><p class="tag">Ablesen, ohne dass es auffällt.</p><a class="knopf" href="https://apps.apple.com/app/nabra-teleprompter/id6848835302">Im App Store laden</a></div>
 <div class="handy"><canvas width="800" height="1200" aria-hidden="true"></canvas><div class="schirm"><img src="b/leer-de.webp" alt=""><div class="spalte" aria-hidden="true"><div class="zeilen"><div>Hallo und herzlich</div><div>willkommen.</div><div class="pause"></div><div>Heute möchte ich</div><div>mit euch über den</div><div>Wert der Zeit</div><div>sprechen.</div><div>Die Zeit ist das</div><div>Wertvollste, was der</div><div>Mensch besitzt.</div><div>Wenn sie vergeht,</div></div></div><div class="insel"></div></div></div>
 <div class="satz"><span class="pro">Pro</span><br><h2>Der Text folgt deiner <b>Stimme</b>.</h2><p>Scroll weiter: Der Text läuft mit. Hältst du an, wartet er. Genau wie beim Sprechen mit Nabra.</p><div class="stimme" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
 </div></section>
@@ -290,7 +289,7 @@ footer a{color:inherit;margin:0 6px;white-space:nowrap}
 </div></div></section>
 <section class="preis"><div class="mitte"><h2 class="auf">Fang kostenlos an.</h2><p class="vor auf">Deine ersten 3 Videos haben alle Pro-Funktionen. Ohne Zahlungsdaten, ohne automatische Verlängerung.</p>
 <div class="plan"><div class="auf"><h3>Kostenlos</h3><ul><li>Skripte schreiben und speichern</li><li>Text läuft in fester Geschwindigkeit</li><li>Videos bis 60 Sekunden in HD</li><li>Kleines Nabra-Wasserzeichen</li></ul></div><div class="p auf"><h3>Nabra Pro</h3><ul><li>Text folgt deiner Stimme</li><li>Automatische Untertitel</li><li>„Satz neu“</li><li>Unbegrenzte Länge und 4K</li><li>Randlicht und eigenes Logo</li><li>Kein Wasserzeichen</li></ul></div></div><p class="klein">Pro gibt es als Jahres-Abo oder als Einmalkauf, der für immer gilt.</p></div></section>
-<section class="schluss dkl"><img class="auf" src="nabra-symbol.png" alt="Nabra-Logo"><h2 class="auf">Bereit für dein nächstes Video?</h2><a class="knopf" href="https://apps.apple.com/app/nabra-teleprompter/id6848835302">Im App Store laden</a><span class="eu">Bald auch in der EU verfügbar.</span></section>
+<section class="schluss dkl"><img class="auf" src="nabra-symbol.png" alt="Nabra-Logo"><h2 class="auf">Bereit für dein nächstes Video?</h2><a class="knopf" href="https://apps.apple.com/app/nabra-teleprompter/id6848835302">Im App Store laden</a></section>
 <section class="hilfe"><div class="mitte"><h2>Hilfe &amp; Support</h2>
 <div class="karte"><h3 style="margin-top:0">Schreib uns</h3><p>Wir helfen dir gern.<br>E-Mail: <a href="mailto:supportnabra@gmail.com">supportnabra@gmail.com</a><br>WhatsApp: <a href="https://wa.me/4915755536512">+49 1575 5536512</a></p><p class="hinweis">Am schnellsten geht es aus der App: <b>Hilfe &amp; Pro › E-Mail an den Support</b>. Dann stehen Gerät und Version schon in der E-Mail.</p></div>
 <h3>Häufige Fragen</h3><div class="karte" style="margin-top:12px"><details><summary>Warum folgt der Text nicht meiner Stimme?</summary><p>Erlaube die Spracherkennung: Einstellungen › Apps › Nabra. Prüfe, ob beim Skript die richtige Sprache eingestellt ist. Sprich nah am Mikrofon. Für manche Sprachen kann das Gerät die Stimme nicht erkennen. Dann läuft der Text in fester Geschwindigkeit.</p></details>
@@ -303,7 +302,7 @@ footer a{color:inherit;margin:0 6px;white-space:nowrap}
 <footer><a href="datenschutz.html#de">Datenschutz</a> · <a href="impressum.html#de">Impressum</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Nutzungsbedingungen (Apple)</a></footer></div>
 <div data-lang="ar" lang="ar" dir="rtl"><main>
 <section class="szene s-held"><div class="pin">
-<div class="auftakt"><img class="zeichen" src="nabra-symbol.png" width="256" height="256" alt="شعار نبرة"><h1>نبرة</h1><p class="tag">اقرأ نصّك وعينك على الكاميرا</p><a class="knopf" href="https://apps.apple.com/app/nabra-teleprompter/id6848835302">حمّله من App Store</a><span class="eu">قريبًا في الاتحاد الأوروبي أيضًا.</span></div>
+<div class="auftakt"><img class="zeichen" src="nabra-symbol.png" width="256" height="256" alt="شعار نبرة"><h1>نبرة</h1><p class="tag">اقرأ نصّك وعينك على الكاميرا</p><a class="knopf" href="https://apps.apple.com/app/nabra-teleprompter/id6848835302">حمّله من App Store</a></div>
 <div class="handy"><canvas width="800" height="1200" aria-hidden="true"></canvas><div class="schirm"><img src="b/leer-ar.webp" alt=""><div class="spalte" aria-hidden="true"><div class="zeilen"><div>السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ</div><div>اللهِ.</div><div class="pause"></div><div>الْيَوْمَ أُرِيدُ أَنْ أُحَدِّثَكُمْ</div><div>عَنْ قِيمَةِ الْوَقْتِ.</div><div>الْوَقْتُ أَغْلَى مَا يَمْلِكُهُ</div><div>الْإِنْسَانُ، فَإِذَا ضَاعَ</div><div>لَا يَعُودُ أَبَدًا.</div><div class="pause"></div><div>فَاسْتَغِلُّوا كُلَّ يَوْمٍ</div></div></div><div class="insel"></div></div></div>
 <div class="satz"><span class="pro">برو</span><br><h2>النص يتبع <b>صوتك</b></h2><p>تابع التمرير: النص يتحرّك معك، وإذا توقفت ينتظرك. وهذا ما يفعله التطبيق عندما تتحدّث.</p><div class="stimme" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
 </div></section>
@@ -320,7 +319,7 @@ footer a{color:inherit;margin:0 6px;white-space:nowrap}
 </div></div></section>
 <section class="preis"><div class="mitte"><h2 class="auf">ابدأ مجانًا</h2><p class="vor auf">أول 3 فيديوهات فيها كل ميزات برو، بلا بيانات دفع وبلا تجديد تلقائي.</p>
 <div class="plan"><div class="auf"><h3>المجاني</h3><ul><li>كتابة النصوص وحفظها</li><li>النص يتحرك بسرعة ثابتة</li><li>فيديوهات حتى 60 ثانية بدقة HD</li><li>علامة مائية صغيرة لنبرة</li></ul></div><div class="p auf"><h3>نبرة برو</h3><ul><li>النص يتبع صوتك</li><li>ترجمة نصية تلقائية</li><li>«أعد الجملة»</li><li>طول غير محدود ودقة 4K</li><li>إضاءة الحواف وشعارك الخاص</li><li>بلا علامة مائية</li></ul></div></div><p class="klein">برو متوفّر باشتراك سنوي أو بشراء واحد مدى الحياة.</p></div></section>
-<section class="schluss dkl"><img class="auf" src="nabra-symbol.png" alt="شعار نبرة"><h2 class="auf">مستعد للفيديو القادم؟</h2><a class="knopf" href="https://apps.apple.com/app/nabra-teleprompter/id6848835302">حمّله من App Store</a><span class="eu">قريبًا في الاتحاد الأوروبي أيضًا.</span></section>
+<section class="schluss dkl"><img class="auf" src="nabra-symbol.png" alt="شعار نبرة"><h2 class="auf">مستعد للفيديو القادم؟</h2><a class="knopf" href="https://apps.apple.com/app/nabra-teleprompter/id6848835302">حمّله من App Store</a></section>
 <section class="hilfe"><div class="mitte"><h2>المساعدة والدعم</h2>
 <div class="karte"><h3 style="margin-top:0">راسلنا</h3><p>يسعدنا أن نساعدك.<br>البريد الإلكتروني: <a href="mailto:supportnabra@gmail.com" dir="ltr">supportnabra@gmail.com</a><br>واتساب: <a href="https://wa.me/4915755536512" dir="ltr">+49 1575 5536512</a></p><p class="hinweis">الطريقة الأسرع من داخل التطبيق: <b>المساعدة وبرو › راسل الدعم عبر البريد</b>، فتكون معلومات الجهاز والإصدار موجودة في الرسالة.</p></div>
 <h3>أسئلة شائعة</h3><div class="karte" style="margin-top:12px"><details><summary>لماذا لا يتبع النص صوتي؟</summary><p>اسمح بالتعرف على الكلام: الإعدادات › التطبيقات › نبرة. تأكد أن لغة النص مضبوطة بشكل صحيح. تكلّم قريبًا من الميكروفون. في بعض اللغات لا يستطيع الجهاز التعرف على الصوت، وعندها يتحرك النص بسرعة ثابتة.</p></details>
@@ -333,7 +332,7 @@ footer a{color:inherit;margin:0 6px;white-space:nowrap}
 <footer><a href="datenschutz.html#ar">سياسة الخصوصية</a> · <a href="impressum.html#ar">بيانات الناشر</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">شروط الاستخدام (Apple)</a></footer></div>
 <div data-lang="en" lang="en" dir="ltr"><main>
 <section class="szene s-held"><div class="pin">
-<div class="auftakt"><img class="zeichen" src="nabra-symbol.png" width="256" height="256" alt="Nabra logo"><h1>Nabra</h1><p class="tag">Read your script, look natural.</p><a class="knopf" href="https://apps.apple.com/app/nabra-teleprompter/id6848835302">Get it on the App Store</a><span class="eu">Coming soon to the EU.</span></div>
+<div class="auftakt"><img class="zeichen" src="nabra-symbol.png" width="256" height="256" alt="Nabra logo"><h1>Nabra</h1><p class="tag">Read your script, look natural.</p><a class="knopf" href="https://apps.apple.com/app/nabra-teleprompter/id6848835302">Get it on the App Store</a></div>
 <div class="handy"><canvas width="800" height="1200" aria-hidden="true"></canvas><div class="schirm"><img src="b/leer-en.webp" alt=""><div class="spalte" aria-hidden="true"><div class="zeilen"><div>Hello and welcome.</div><div class="pause"></div><div>Today I want to talk</div><div>to you about the</div><div>value of time.</div><div>Time is the most</div><div>precious thing</div><div>we have.</div><div>Once it’s gone,</div><div>it never comes back.</div></div></div><div class="insel"></div></div></div>
 <div class="satz"><span class="pro">Pro</span><br><h2>Your text follows <b>your voice</b>.</h2><p>Keep scrolling: the text moves with you. Stop, and it waits. That’s exactly what Nabra does when you speak.</p><div class="stimme" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
 </div></section>
@@ -350,7 +349,7 @@ footer a{color:inherit;margin:0 6px;white-space:nowrap}
 </div></div></section>
 <section class="preis"><div class="mitte"><h2 class="auf">Start for free.</h2><p class="vor auf">Your first 3 videos include every Pro feature. No payment details, nothing renews.</p>
 <div class="plan"><div class="auf"><h3>Free</h3><ul><li>Write and save scripts</li><li>Text runs at a fixed speed</li><li>Videos up to 60 seconds in HD</li><li>Small Nabra watermark</li></ul></div><div class="p auf"><h3>Nabra Pro</h3><ul><li>Text follows your voice</li><li>Automatic captions</li><li>“Redo line”</li><li>Unlimited length and 4K</li><li>Edge Light and your own logo</li><li>No watermark</li></ul></div></div><p class="klein">Pro is available as a yearly subscription or a one-time purchase that lasts forever.</p></div></section>
-<section class="schluss dkl"><img class="auf" src="nabra-symbol.png" alt="Nabra logo"><h2 class="auf">Ready for your next video?</h2><a class="knopf" href="https://apps.apple.com/app/nabra-teleprompter/id6848835302">Get it on the App Store</a><span class="eu">Coming soon to the EU.</span></section>
+<section class="schluss dkl"><img class="auf" src="nabra-symbol.png" alt="Nabra logo"><h2 class="auf">Ready for your next video?</h2><a class="knopf" href="https://apps.apple.com/app/nabra-teleprompter/id6848835302">Get it on the App Store</a></section>
 <section class="hilfe"><div class="mitte"><h2>Help &amp; Support</h2>
 <div class="karte"><h3 style="margin-top:0">Contact us</h3><p>We're happy to help.<br>Email: <a href="mailto:supportnabra@gmail.com">supportnabra@gmail.com</a><br>WhatsApp: <a href="https://wa.me/4915755536512">+49 1575 5536512</a></p><p class="hinweis">Fastest from inside the app: <b>Help &amp; Pro › Email Support</b>. Your device and app version are then already in the email.</p></div>
 <h3>Frequently Asked Questions</h3><div class="karte" style="margin-top:12px"><details><summary>Why doesn&#x27;t the text follow my voice?</summary><p>Allow speech recognition: Settings › Apps › Nabra. Check that the script&#x27;s language is set correctly. Speak close to the microphone. For some languages the device can&#x27;t recognize speech; then the text runs at a fixed speed.</p></details>
